@@ -164,6 +164,7 @@ to date at the end of every milestone.
 - **Alarm texts**: the `errors` list of the state (its shape is not
   documented: texts, or objects with a label, a description, a code), five
   shown, the others counted; the alarm code of an AF-1 when not 0.
+- 2026-12-08 — Logo: not found; https://www.compit.com.pl and https://compit.pl show no Compit logo image in the header (only a favicon and an iNext logo); legal entity not read. Holder: 'their respective owner'.
 
 ## Next
 

@@ -50,3 +50,5 @@ What was ported, and how it was changed:
 - `consts.py` (`CompitHVACMode`) and the device definitions of the Nano
   thermostats: the values of the heating season (0 winter, 1 summer,
   2 cooling).
+
+Compit and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

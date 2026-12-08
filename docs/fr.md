@@ -141,5 +141,6 @@ en cours.
 ## Crédits
 
 Logique portée de [compit-inext-api](https://github.com/Przemko92/compit-inext-api)
-(Apache-2.0, Przemko92), voir `THIRD_PARTY_NOTICES.md`. Compit et iNext sont des
-marques de leur propriétaire.
+(Apache-2.0, Przemko92), voir `THIRD_PARTY_NOTICES.md`.
+
+Compit et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par lui.

@@ -135,5 +135,6 @@ try: a sign-in left less than a minute before the restart, or a pause of iNext
 ## Credits
 
 Logic ported from [compit-inext-api](https://github.com/Przemko92/compit-inext-api)
-(Apache-2.0, Przemko92), see `THIRD_PARTY_NOTICES.md`. Compit and iNext are
-trademarks of their owner.
+(Apache-2.0, Przemko92), see `THIRD_PARTY_NOTICES.md`.
+
+Compit and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

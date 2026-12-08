@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice added (Compit and its logo, unofficial integration)
+
 ## [0.1.4] - 2026-12-03
 
 ### Security

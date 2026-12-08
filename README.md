@@ -81,3 +81,5 @@ builds the multi-arch image to GHCR and publishes the GitHub Release.
 Apache-2.0 (`LICENSE`). The ported logic comes from an Apache-2.0 project,
 credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also shipped
 in the Docker image).
+
+Compit and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.
